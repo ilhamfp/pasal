@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ilhamfp-pasal-badge.png)](https://mseep.ai/app/ilhamfp-pasal)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo/lockup-dark-bg.svg" />
