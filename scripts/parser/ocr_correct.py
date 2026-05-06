@@ -34,6 +34,9 @@ _OCR_PATTERNS: list[tuple[re.Pattern, str]] = [
     (re.compile(r'ﬀ'), 'ff'),
     (re.compile(r'\u00a0'), ' '),  # Non-breaking space → regular space
 
+    # Double periods from OCR/tokenization artifacts, while preserving ellipsis
+    (re.compile(r'(?<![.])\.{2}(?![.])'), '.'),
+
     # Common scanner artifacts
     (re.compile(r'^[;,.]$', re.MULTILINE), ''),  # Lone punctuation on a line
     (re.compile(r'^\s*[-_]{3,}\s*$', re.MULTILINE), ''),  # Horizontal rules from scan lines
